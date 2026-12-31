@@ -12,4 +12,10 @@ A local test runner passed synthetic data through 27 module calls across four in
 | Replies and scheduling | Interest stopped follow-ups. A simulated booking succeeded, an overlapping slot was refused, and rescheduling and cancellation succeeded. |
 | Opt-out | A later unsubscribe persisted across restart and blocked a different identifier for the same test domain. |
 
-The tests used a local mail sink, a test calendar and a shared local database. A separate exercise recorded a synthetic recovery alert in a private issue. Source-policy tests used mock responses. Human sign-off, live-source validation, distributed concurrency, provider integration and unattended operation remain unverified. These results do not demonstrate customer acquisition or conversion rates.
+## Human acceptance follow-up
+
+The repository owner separately approved one synthetic prospect and its exact draft. Both decisions were verified against the private review record. A subsequent connected run used these decisions and passed ten grouped checks. Prospect approval alone left delivery blocked. Synchronising again after restart recorded no duplicate approvals. The local sink captured one message in this run and the test calendar had no remaining bookings after cancellation.
+
+Four additional worker interruptions tested delivery recovery. Matching receipts restored the recorded delivery status without a resend. Unknown and conflicting receipts required review. Suppression blocked further processing. An orchestration replay with a missing draft approval stopped before calling any workflow modules.
+
+These results cover the synthetic revision only. Source-policy tests used mock responses. Live-source validation, distributed concurrency, external provider integration and unattended operation remain unverified. No real email, appointment or production activation was authorised. These results do not demonstrate customer acquisition or conversion rates.
