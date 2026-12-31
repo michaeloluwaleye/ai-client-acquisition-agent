@@ -66,3 +66,7 @@ No open-source licence is granted at this stage. All rights reserved unless othe
 
 ## Disclaimer
 This is a self-directed internal development project; targets are not validated customer results.
+
+## Test evidence
+
+[Read the synthetic milestone report](docs/synthetic-milestones.md) for observed outcomes, replay limitations and deployment prerequisites.
