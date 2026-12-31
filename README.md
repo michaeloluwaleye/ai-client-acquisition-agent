@@ -25,13 +25,16 @@ Google Sheets → Make.com validation → research/enrichment → deterministic 
 - [x] Expanded qualification engine v3.3: 16/16 synthetic acceptance tests passed, including Hot/Warm/Cold scoring, evidence completeness, UK scope, opt-outs, invalid input, duplicate prevention, stale research and approval preservation.
 - [x] Repeat search returned zero eligible synthetic records after processing.
 - [x] AI research lab: successful structured evidence extraction from synthetic research material after schema corrections; four additional simulated evidence-validation tests passed.
-- [ ] Complete AI research negative tests, approved-source workflow validation, failure-recovery and concurrency testing.
+- [x] Research safety regression: 5/5 saved synthetic model responses passed strengthened evidence safeguards after correction. This validates the safeguards, not raw extraction accuracy.
+- [ ] Improve extraction accuracy, complete approved-source workflow validation, and test failure recovery and concurrency.
 - [ ] Verify five real prospect records and evidence sources.
-- [x] Test deterministic fit scoring and evidence-completeness routing with synthetic data; no outreach generation yet.
+- [x] Test deterministic fit scoring and evidence-completeness routing with synthetic data.
 - [x] Verify a controlled Google Sheets write-back to the intended synthetic row (three cells updated).
-- [ ] Implement separate human approval, suppression and contact-eligibility gates.
-- [ ] Implement service matching against an expandable catalogue and test AI-assisted draft generation (review only; no sending).
-- [ ] Build follow-up and reply management, appointment setting, and operational monitoring.
+- [x] Human review ledger: 4/4 synthetic decision-recording tests passed.
+- [x] Match both initial services and generate synthetic outreach drafts; simulate follow-up, suppression and appointment flows (5/5 simulation tests).
+- [x] Local appointment/calendar simulation: 11/11 tests passed, including conflict handling. Monitoring dashboard verified; no duplicate simulation event IDs reported.
+- [ ] Implement authenticated human approval and persistent cross-scenario suppression; integrate approved-source retrieval, sandbox email/calendar, reply management and external alerts.
+- [ ] Execute connected end-to-end integration tests.
 - [ ] Complete UAT and a safe demo.
 
 ## Development milestones
@@ -39,14 +42,17 @@ Google Sheets → Make.com validation → research/enrichment → deterministic 
 | Phase | Status |
 |---|---|
 | Qualification engine | Synthetic acceptance tests passed (16/16); concurrency and failure-recovery testing pending |
-| AI research and enrichment | Partial: structured extraction demonstrated; negative and source-workflow tests pending |
-| Human review | Planned |
-| Service matching and outreach | Planned |
-| Follow-ups and reply management | Planned |
-| Appointment setting | Planned |
-| Monitoring and deployment | Planned |
+| AI research and enrichment | Partial: 5/5 strengthened safeguard replay tests passed; live-source retrieval and extraction accuracy improvements pending |
+| Human review | Partial: 4/4 decision-recording tests passed; authenticated approval pending |
+| Service matching and outreach | Partial: two catalogue products matched and synthetic drafts generated; no live email |
+| Follow-ups and reply management | Partial: scheduling and suppression simulated; persistent cross-scenario controls and inbox integration pending |
+| Appointment setting | Partial: 5/5 outreach/booking simulations and 11/11 local calendar tests passed; external calendar integration pending |
+| Monitoring and deployment | Partial: dashboard verified; external alerts and connected end-to-end tests pending |
 
-Both development scenarios remain inactive. No live outreach or appointments have been initiated. The reported tests used isolated synthetic data; production readiness, commercial performance and live-source research have not been established.
+All four development scenarios were reported inactive. No live outreach or real appointments have been initiated. Later phases were tested using individual modules and synthetic inputs, not a fully connected workflow. Coverage of the development architecture does not establish production readiness.
+
+### AI output validation finding
+Four of five additional synthetic extraction responses contained unsupported claims. After validation rules were strengthened, all five saved responses passed the safety replay checks. This demonstrates detection and rejection of unsupported content, not a 100% accurate model. Human evidence verification remains mandatory. Commercial performance and live-source research have not been established.
 
 ## Related portfolio projects
 - [YouTube Comment Intelligence Agent](https://github.com/michaeloluwaleye/youtube-comment-intelligence-agent) — deployed controlled live pilot.
