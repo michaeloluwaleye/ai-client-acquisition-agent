@@ -70,3 +70,5 @@ This is a self-directed internal development project; targets are not validated 
 ## Test evidence
 
 [Read the synthetic milestone report](docs/synthetic-milestones.md) for observed outcomes, replay limitations and deployment prerequisites.
+
+[Connected test results](docs/connected-validation.md) · [Pilot readiness assessment](docs/pilot-readiness.md)
