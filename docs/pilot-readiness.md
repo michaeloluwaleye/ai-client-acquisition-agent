@@ -2,6 +2,12 @@
 
 **Live outreach remains disabled.**
 
+## Synthetic recovery tests · 2 January 2027
+
+Five local tests passed. Two clients competing for one dispatch made a single attempt. After a simulated interruption, the workflow checked delivery evidence before proceeding. Missing or ambiguous evidence prevented another send. A separate process confirmed that an opt-out still blocked booking after restart.
+
+The timing test used a simulated clock. Connected testing of this combined workflow awaits fresh human approval. Continuous hosting and distributed recovery remain unverified.
+
 ## Dedicated provider checkpoint · 1 January 2027
 
 A restricted test account sent four synthetic messages to itself in one thread. The test used a manually accelerated follow-up. The interest reply stopped scheduling and a later opt-out blocked further delivery after restart. A private secondary calendar confirmed one test event, reflected the changed time and showed no active test event after cancellation. No external recipients or guests participated.
